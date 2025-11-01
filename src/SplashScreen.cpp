@@ -4,8 +4,8 @@ void showAnimatedSplashScreen(TFT_eSPI& tft) {
     // Clear screen with black background
     tft.fillScreen(TFT_BLACK);
     
-    // Show the Mazduino logo
-    showMazduinoLogo(tft);
+    // Show the ASAMADA92 logo
+    showAsamada92Logo(tft);
     
     // Add a short loading animation
     for (int i = 0; i <= 100; i += 10) {
@@ -18,8 +18,13 @@ void showAnimatedSplashScreen(TFT_eSPI& tft) {
 }
 
 void showMazduinoLogo(TFT_eSPI& tft) {
-    // Use the optimized function from mazduino.h
-    drawMazduinoSplash(tft, -1, -1, TFT_WHITE, TFT_BLACK);
+    // Now shows ASAMADA92 logo instead of Mazduino
+    displayAsamada92Splash(tft);
+}
+
+void showAsamada92Logo(TFT_eSPI& tft) {
+    // Use the ASAMADA92 splash function
+    displayAsamada92Splash(tft);
 }
 
 void drawLoadingProgress(TFT_eSPI& tft, int progress) {
